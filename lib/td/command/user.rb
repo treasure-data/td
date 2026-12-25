@@ -11,7 +11,7 @@ module Command
     user = users.find {|user| name == user.name }
     unless user
       $stderr.puts "User '#{name}' does not exist."
-      $stderr.puts "Use '#{$prog} " + Config.cl_options_string + "user:create <name>' to create an user."
+      $stderr.puts "Use '#{$prog} " + Config.cl_options_string + "user:create <name>' to create a user."
       exit 1
     end
 
@@ -37,7 +37,7 @@ module Command
 
     if rows.empty?
       $stderr.puts "There are no users."
-      $stderr.puts "Use '#{$prog} " + Config.cl_options_string + "user:create <name>' to create an users."
+      $stderr.puts "Use '#{$prog} " + Config.cl_options_string + "user:create <name>' to create a user."
     end
   end
 
@@ -164,11 +164,11 @@ module Command
     rescue TreasureData::NotFoundError
       $stderr.puts "User '#{name}' or API key '#{key}' does not exist."
       $stderr.puts "Use '#{$prog} " + Config.cl_options_string + "users' to show users."
-      $stderr.puts "Use '#{$prog} " + Config.cl_options_string + "user:apikeys '#{key}' to show API keys"
+      $stderr.puts "Use '#{$prog} " + Config.cl_options_string + "user:apikeys #{name}' to show API keys"
       exit 1
     end
 
-    $stderr.puts "Removed an an API key from user '#{name}'."
+    $stderr.puts "Removed an API key from user '#{name}'."
   end
 
   def user_apikey_list(op)

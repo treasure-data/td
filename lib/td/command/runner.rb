@@ -71,7 +71,7 @@ EOF
       end
     end
 
-    # there local vars are loaded with the values of the options below
+    # these local vars are loaded with the values of the options below
     # here they are preloaded with the defaults
     config_path = @config_path
     apikey = @apikey
@@ -193,7 +193,7 @@ EOF
       # List of known exceptions:
       #   => ParameterConfigurationError
       #   => BulkImportExecutionError
-      #   => UpUpdateError
+      #   => UpdateError
       #   => ImportError
       require 'td/client/api'
       #   => APIError
