@@ -78,7 +78,7 @@ module Command
       end
 
       begin
-        # enalbe SSL for the authentication
+        # enable SSL for the authentication
         opts = {}
         opts[:ssl] = true
         opts[:endpoint] = endpoint if endpoint

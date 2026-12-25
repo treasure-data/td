@@ -23,7 +23,7 @@ class Config
   @@cl_endpoint = false # flag to indicate whether an endpoint has been provided through the command-line
   @@import_endpoint = ENV['TREASURE_DATA_API_IMPORT_SERVER'] || ENV['TD_API_IMPORT_SERVER']
   @@import_endpoint = nil if @@endpoint == ""
-  @@cl_import_endpoint = false # flag to indicate whether an endpoint has been provided through the command-line option
+  @@cl_import_endpoint = false # flag to indicate whether an import endpoint has been provided through the command-line option
   @@secure = true
   @@retry_post_requests = false
 

@@ -314,12 +314,12 @@ module List
   add_list 'apikey:set', %w[apikey], 'Set Treasure Data API key', [], false
 
   add_list 'user:list', %w[], 'Show list of users'
-  add_list 'user:show', %w[name], 'Show an user'
-  add_list 'user:create', %w[name], 'Create an user'
-  add_list 'user:delete', %w[name], 'Delete an user'
-  add_list 'user:apikey:list', %w[name], 'Show API keys of an user'
-  add_list 'user:apikey:add', %w[name], 'Add an API key to an user'
-  add_list 'user:apikey:remove', %w[name apikey], 'Remove an API key from an user'
+  add_list 'user:show', %w[name], 'Show a user'
+  add_list 'user:create', %w[name], 'Create a user'
+  add_list 'user:delete', %w[name], 'Delete a user'
+  add_list 'user:apikey:list', %w[name], 'Show API keys of a user'
+  add_list 'user:apikey:add', %w[name], 'Add an API key to a user'
+  add_list 'user:apikey:remove', %w[name apikey], 'Remove an API key from a user'
   add_list 'user:password:change', %w[name], 'Change password for any user (must be an Administrator)'
 
   add_list 'server:status', %w[], 'Show status of the Treasure Data server'
